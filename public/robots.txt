@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drufontael.github.io/sitemap.xml
+Sitemap: https://drufontael.dpdns.org/sitemap.xml

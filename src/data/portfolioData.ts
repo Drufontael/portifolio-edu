@@ -375,10 +375,10 @@ export const FEATURED_PROJECTS: Repository[] = [
       'Dispersão de receitas culinárias em anotações manuais e falta de padronização na categorização de ingredientes, porções e avaliações entre usuários.',
     problemLabel: 'Problema abordado',
     eduardoContribution:
-      'Concepção e desenvolvimento integral do backend em Java 21 e Spring Boot 3, modelagem do domínio, implementação de autenticação stateless com Spring Security e tokens JWT, conteinerização de todos os serviços com Docker Compose e elaboração de suíte de testes unitários com JUnit 5 e Mockito.',
+      'Concepção e desenvolvimento integral do backend em Java 17 e Spring Boot 3, modelagem do domínio, implementação de autenticação stateless com Spring Security e tokens JWT, conteinerização de todos os serviços com Docker Compose e elaboração de suíte de testes unitários com JUnit 5 e Mockito.',
     mainTechnicalDecision:
       'Adoção de Arquitetura Hexagonal (Ports & Adapters) para desacoplar completamente o núcleo de regras de negócio de frameworks web e drivers de persistência, permitindo testes unitários rápidos e independentes de infraestrutura.',
-    technologies: ['Java 21', 'Spring Boot 3', 'Spring Security', 'JWT', 'PostgreSQL', 'Docker Compose', 'JUnit 5', 'Mockito', 'Next.js', 'TypeScript'],
+    technologies: ['Java 17', 'Spring Boot 3', 'Spring Security', 'JWT', 'PostgreSQL', 'Docker Compose', 'JUnit 5', 'Mockito', 'Next.js', 'TypeScript'],
     status: {
       label: 'Funcional (v1.0)',
       type: 'completed',
